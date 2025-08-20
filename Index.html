@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DENCITY HOTEL | Luxury & Comfort</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="logo">DENCITY HOTEL</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Welcome to DENCITY HOTEL</h1>
+      <p>Luxury, comfort, and world-class hospitality in the heart of the city.</p>
+      <a href="#rooms" class="btn">Explore Rooms</a>
+    </div>
+  </section><!-- BOOKING SECTION -->
+  <section id="booking" class="booking">
+    <h2>Book Your Stay</h2>
+    <form class="booking-form">
+      <div class="form-group">
+        <label for="checkin">Check-in</label>
+        <input type="date" id="checkin" required>
+      </div>
+
+      <div class="form-group">
+        <label for="checkout">Check-out</label>
+        <input type="date" id="checkout" required>
+      </div>
+
+      <div class="form-group">
+        <label for="guests">Guests</label>
+        <select id="guests" required>
+          <option value="">Select</option>
+          <option>1 Guest</option>
+          <option>2 Guests</option>
+          <option>3 Guests</option>
+          <option>4 Guests</option>
+          <option>5+ Guests</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <button type="submit" class="btn">Check Availability</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          At <strong>DENCITY HOTEL</strong>, we redefine modern hospitality. Located in 
+          the heart of Nairobi, our hotel blends urban style with warm service.
+        </p>
+        <p>
+          Whether you’re visiting for business or leisure, our elegant rooms, 
+          fine dining, and premium amenities promise an unforgettable stay.
+        </p>
+      </div>
+      <div class="about-img">
+        <img src="assets/images/about.jpg" alt="About Dencity Hotel">
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS SECTION -->
+  <section id="rooms" class="section">
+    <h2>Our Rooms</h2>
+    <div class="room-list">
+      <div class="room">
+  <img src="assets/images/room1.jpg" alt="Standard Room">
+  <h3>Standard Room</h3>
+  <p>Cozy and affordable with modern comfort.</p>
+</div>
+<div class="room">
+  <img src="assets/images/room2.jpg" alt="Deluxe Room">
+  <h3>Deluxe Room</h3>
+  <p>Stylish rooms with stunning city views.</p>
+</div>
+<div class="room">
+  <img src="assets/images/room3.jpg" alt="Executive Suite">
+  <h3>Executive Suite</h3>
+  <p>Spacious luxury for premium experiences.</p>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:info@dencityhotel.com">info@dencityhotel.com</a></p>
+    <p>Phone: +254 700 123456</p>
+    <p>Location: Nairobi, Kenya</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 DENCITY HOTEL | Designed with ❤️ in Kenya</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
